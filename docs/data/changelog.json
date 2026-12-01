@@ -1,5 +1,768 @@
 [
   {
+    "date": "2026-12-02T02:12:05.090751+09:00",
+    "new_products": [],
+    "removed_products": [],
+    "availability_changes": [
+      {
+        "product_title": "NUROJUNK 1st ONE-MAN LIVE \"GROUND ZERO\"　【在庫販売】",
+        "singers": [
+          "NUROJUNK",
+          "カグラ",
+          "サクヤ"
+        ],
+        "variant": "ビッグシルエットTシャツ　Lサイズ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "Diα Halloween Goods 2026",
+        "singers": [
+          "Diα"
+        ],
+        "variant": "ハロウィンミニセット",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMNZ 5th ONE-MAN LIVE 「GOIN'UP」 Blu-ray",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "【Blu-ray】KMNZ 5th ONE-MAN LIVE「GOIN'UP」",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "HTH SUPPLY AUTUMN COLLECTION 2026",
+        "singers": [
+          "BAMBI",
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "コンプリートセット（Tシャツ／Mサイズ）",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "HTH SUPPLY AUTUMN COLLECTION 2026",
+        "singers": [
+          "BAMBI",
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "コンプリートセット（Tシャツ／Lサイズ）",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "HTH SUPPLY AUTUMN COLLECTION 2026",
+        "singers": [
+          "BAMBI",
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "コンプリートセット（Tシャツ／XLサイズ）",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "HTH SUPPLY AUTUMN COLLECTION 2026",
+        "singers": [
+          "BAMBI",
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "Tシャツ　Mサイズ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "HTH SUPPLY AUTUMN COLLECTION 2026",
+        "singers": [
+          "BAMBI",
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "Tシャツ　Lサイズ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "HTH SUPPLY AUTUMN COLLECTION 2026",
+        "singers": [
+          "BAMBI",
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "Tシャツ　XLサイズ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "HTH SUPPLY AUTUMN COLLECTION 2026",
+        "singers": [
+          "BAMBI",
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "ビーニー",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "HTH SUPPLY AUTUMN COLLECTION 2026",
+        "singers": [
+          "BAMBI",
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "カラーアクリルキーホルダー　BAMBI",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "HTH SUPPLY AUTUMN COLLECTION 2026",
+        "singers": [
+          "BAMBI",
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "カラーアクリルキーホルダー　MOCO",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "HTH SUPPLY AUTUMN COLLECTION 2026",
+        "singers": [
+          "BAMBI",
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "ショルダーバック",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "HTH SUPPLY AUTUMN COLLECTION 2026",
+        "singers": [
+          "BAMBI",
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "ロゴベルト",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "HTH SUPPLY AUTUMN COLLECTION 2026",
+        "singers": [
+          "BAMBI",
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "【CD】NO LEASH",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMNPACK",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMN STADIUM JUMPER　Msize",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMN STADIUM JUMPER　Lsize",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMN STADIUM JUMPER　XLsize",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMNHOODIE　Msize",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMNHOODIE　Lsize",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMNHOODIE　XLsize",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMN LONG SLEEVE T SHIRTS　Msize",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMN LONG SLEEVE T SHIRTS　Lsize",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMN LONG SLEEVE T SHIRTS　XLsize",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMN STACKING MUG　【LITA】",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMN STACKING MUG　【TINA】",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMN STACKING MUG　【NERO】",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMN Acrylic Keychain Set　【LITA】",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMN Acrylic Keychain Set　【TINA】",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMN Acrylic Keychain Set　【NERO】",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "【Random】KMN RUBBER KEY",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "【CD】Singli「MiMiMi」",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMNBEANIE",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMN WALLET CHAIN",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "KMN SUPPLY 2026 AUTUMN",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMN GRAPHIC CLEAR POSUTER",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "コンプリートセット（Tシャツ/Mサイズ、シャワーサンダル/24cm）",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "コンプリートセット（Tシャツ/Lサイズ、シャワーサンダル/24cm）",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "コンプリートセット（Tシャツ/XLサイズ、シャワーサンダル/24cm）",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "コンプリートセット（Tシャツ/Mサイズ、シャワーサンダル/27cm）",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "コンプリートセット（Tシャツ/Lサイズ、シャワーサンダル/27cm）",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "コンプリートセット（Tシャツ/XLサイズ、シャワーサンダル/27cm）",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "コンプリートセット（Tシャツ/Mサイズ、シャワーサンダル/29cm）",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "コンプリートセット（Tシャツ/Lサイズ、シャワーサンダル/29 cm）",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "コンプリートセット（Tシャツ/XLサイズ、シャワーサンダル/29 cm）",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "ヴィンテージ風Tシャツ Mサイズ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "ヴィンテージ風Tシャツ Lサイズ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "ヴィンテージ風Tシャツ XLサイズ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "靴下",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "シャワーサンダル 24cm",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "シャワーサンダル 27cm",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "シャワーサンダル 29cm",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "ランダムダイカットステッカー 5種＋ネロ書き下ろし1種",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "NERO 2026 BIRTHDAY OFFICIAL GOODS",
+        "singers": [
+          "KMNZ",
+          "NERO"
+        ],
+        "variant": "3連ラバーストラップ（NEROバージョン1種）",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "ミタクルブロック×KMNZ COLLABORATIONS",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "ミタクルブロック×KMNZ COLLABORATIONS LITA ver.",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "ミタクルブロック×KMNZ COLLABORATIONS",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "ミタクルブロック×KMNZ COLLABORATIONS NERO ver.",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "ミタクルブロック×KMNZ COLLABORATIONS",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "ミタクルブロック×KMNZ COLLABORATIONS TINA ver.",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "ミタクルブロック×KMNZ COLLABORATIONS",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "ミタクルブロック×KMNZ COLLABORATIONS コンプリートセット（ステージ付き）",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "MOCO BD 2026 OFFICIAL GOODS",
+        "singers": [
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "コンプリートセット (Tシャツ/Mサイズ)",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "MOCO BD 2026 OFFICIAL GOODS",
+        "singers": [
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "コンプリートセット (Tシャツ/Lサイズ)",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "MOCO BD 2026 OFFICIAL GOODS",
+        "singers": [
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "コンプリートセット (Tシャツ/XLサイズ)",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "MOCO BD 2026 OFFICIAL GOODS",
+        "singers": [
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "ビッグシルエットTシャツ Mサイズ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "MOCO BD 2026 OFFICIAL GOODS",
+        "singers": [
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "ビッグシルエットTシャツ Lサイズ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "MOCO BD 2026 OFFICIAL GOODS",
+        "singers": [
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "ビッグシルエットTシャツXLサイズ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "MOCO BD 2026 OFFICIAL GOODS",
+        "singers": [
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "MOCO IDカード",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "MOCO BD 2026 OFFICIAL GOODS",
+        "singers": [
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "ネームタグ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "MOCO BD 2026 OFFICIAL GOODS",
+        "singers": [
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "灰皿風アクセサリー入れ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "MOCO BD 2026 OFFICIAL GOODS",
+        "singers": [
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "variant": "ステッカー5種セット",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "【KMNZ】Single CD「Cont’d」",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "【KMNZ】Single CD「Cont’d」",
+        "before": true,
+        "after": false
+      }
+    ]
+  },
+  {
     "date": "2026-11-27T18:33:01.831822+09:00",
     "new_products": [
       {
