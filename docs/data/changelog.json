@@ -1,5 +1,117 @@
 [
   {
+    "date": "2026-12-03T07:34:03.596460+09:00",
+    "new_products": [
+      {
+        "id": 15537105076450,
+        "title": "RK Music Fes.2026 【Blu-ray  / ビジュアル複製原画 / チェキホルダー】",
+        "handle": "rk-music-fes-2026-blu-ray",
+        "singers": [
+          "BAMBI",
+          "CONA",
+          "CULUA",
+          "Diα",
+          "HACHI",
+          "HONK THE HORN",
+          "IMI",
+          "KMNZ",
+          "LEWNE",
+          "LITA",
+          "LIVE UNION",
+          "MEDA",
+          "MOCO",
+          "NERO",
+          "NEUN",
+          "NUROJUNK",
+          "RK Music Fes.2026",
+          "TINA",
+          "VESPERBELL",
+          "wouca",
+          "XIDEN",
+          "カグラ",
+          "サクヤ",
+          "ヨノ",
+          "ヨミ",
+          "妃玖",
+          "水瀬 凪",
+          "深影",
+          "瀬戸乃とと",
+          "羽緒"
+        ],
+        "tags": [
+          "BAMBI",
+          "CONA",
+          "CULUA",
+          "Diα",
+          "Fused",
+          "HACHI",
+          "HONK THE HORN",
+          "IMI",
+          "KMNZ",
+          "LEWNE",
+          "LITA",
+          "LIVE UNION",
+          "MEDA",
+          "MOCO",
+          "NERO",
+          "NEUN",
+          "NEW",
+          "NUROJUNK",
+          "RK Music",
+          "RK Music Fes.2026",
+          "TINA",
+          "VESPERBELL",
+          "wouca",
+          "XIDEN",
+          "カグラ",
+          "サクヤ",
+          "ヨノ",
+          "ヨミ",
+          "受注生産商品",
+          "妃玖",
+          "水瀬 凪",
+          "深影",
+          "瀬戸乃とと",
+          "羽緒"
+        ],
+        "thumbnail": "https://cdn.shopify.com/s/files/1/0747/7778/8642/files/rkmusicfes2026_BD_menu_EC.png?v=1796196166",
+        "url": "https://shop.reality-studios.inc/products/rk-music-fes-2026-blu-ray",
+        "published_at": "2026-12-02T18:00:00+09:00",
+        "updated_at": "2026-12-03T07:34:03+09:00",
+        "variants": [
+          {
+            "title": "【Blu-ray】RK Music Fes.2026",
+            "price": 27000,
+            "available": true
+          },
+          {
+            "title": "ビジュアル複製原画",
+            "price": 18000,
+            "available": true
+          },
+          {
+            "title": "チェキホルダー",
+            "price": 3500,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "removed_products": [],
+    "availability_changes": [
+      {
+        "product_title": "HACHI 4th ONE-MAN Live \"Revealia\" 場面写ブロマイド",
+        "singers": [
+          "HACHI",
+          "LIVE UNION"
+        ],
+        "variant": "場面写ブロマイド",
+        "before": true,
+        "after": false
+      }
+    ]
+  },
+  {
     "date": "2026-12-02T02:12:05.090751+09:00",
     "new_products": [],
     "removed_products": [],
