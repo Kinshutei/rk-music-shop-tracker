@@ -1,5 +1,305 @@
 [
   {
+    "date": "2026-12-05T17:54:23.365524+09:00",
+    "new_products": [
+      {
+        "id": 15614784504034,
+        "title": "【受注販売】 wouca 1st ONE-MAN LIVE \"Heart Filling\" OFFICIAL GOODS",
+        "handle": "受注販売-wouca-1st-one-man-live-heart-filling-official-goods",
+        "singers": [
+          "wouca"
+        ],
+        "tags": [
+          "RK Music",
+          "wouca",
+          "受注生産商品"
+        ],
+        "thumbnail": "https://cdn.shopify.com/s/files/1/0747/7778/8642/files/wouca_Heart_filling_EC_1204_1ol_02.jpg?v=1796366621",
+        "url": "https://shop.reality-studios.inc/products/受注販売-wouca-1st-one-man-live-heart-filling-official-goods",
+        "published_at": "2026-12-04T18:00:03+09:00",
+        "updated_at": "2026-12-05T17:54:23+09:00",
+        "variants": [
+          {
+            "title": "ランダム CDジャケット風キーホルダー",
+            "price": 1000,
+            "available": true
+          },
+          {
+            "title": "ランダム チェキ風カード",
+            "price": 500,
+            "available": true
+          },
+          {
+            "title": "ランダム 場面写ブロマイド",
+            "price": 500,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": 15558336217314,
+        "title": "【在庫販売】wouca 1st ONE-MAN LIVE \"Heart Filling\" OFFICIAL GOODS",
+        "handle": "wouca-1st-one-man-live-heart-filling-official-goods",
+        "singers": [
+          "wouca"
+        ],
+        "tags": [
+          "RK Music",
+          "wouca"
+        ],
+        "thumbnail": "https://cdn.shopify.com/s/files/1/0747/7778/8642/files/wouca_Heartfilling_EC_1126_1ol_02.png?v=1795705894",
+        "url": "https://shop.reality-studios.inc/products/wouca-1st-one-man-live-heart-filling-official-goods",
+        "published_at": "2026-12-04T18:00:03+09:00",
+        "updated_at": "2026-12-05T17:54:23+09:00",
+        "variants": [
+          {
+            "title": "ビッグシルエットTシャツ　Lサイズ",
+            "price": 7500,
+            "available": true
+          },
+          {
+            "title": "ビッグシルエットTシャツ　XLサイズ",
+            "price": 7500,
+            "available": true
+          },
+          {
+            "title": "フェイスタオル",
+            "price": 3300,
+            "available": true
+          },
+          {
+            "title": "アクリルスタンド",
+            "price": 2200,
+            "available": true
+          },
+          {
+            "title": "バングルライト",
+            "price": 2500,
+            "available": true
+          },
+          {
+            "title": "ペンライトフィルム",
+            "price": 1000,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "removed_products": [],
+    "availability_changes": [
+      {
+        "product_title": "RK Music Halloween Goods 2026",
+        "singers": [
+          "BAMBI",
+          "NEUN",
+          "XIDEN",
+          "サクヤ",
+          "焔魔るり",
+          "羽緒"
+        ],
+        "variant": "アクリルスタンドコンプリートセット",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "RK Music Halloween Goods 2026",
+        "singers": [
+          "BAMBI",
+          "NEUN",
+          "XIDEN",
+          "サクヤ",
+          "焔魔るり",
+          "羽緒"
+        ],
+        "variant": "アクリルスタンド 焔魔るり",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "RK Music Halloween Goods 2026",
+        "singers": [
+          "BAMBI",
+          "NEUN",
+          "XIDEN",
+          "サクヤ",
+          "焔魔るり",
+          "羽緒"
+        ],
+        "variant": "アクリルスタンド 羽緒",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "RK Music Halloween Goods 2026",
+        "singers": [
+          "BAMBI",
+          "NEUN",
+          "XIDEN",
+          "サクヤ",
+          "焔魔るり",
+          "羽緒"
+        ],
+        "variant": "アクリルスタンド BAMBI",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "RK Music Halloween Goods 2026",
+        "singers": [
+          "BAMBI",
+          "NEUN",
+          "XIDEN",
+          "サクヤ",
+          "焔魔るり",
+          "羽緒"
+        ],
+        "variant": "アクリルスタンド サクヤ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "RK Music Halloween Goods 2026",
+        "singers": [
+          "BAMBI",
+          "NEUN",
+          "XIDEN",
+          "サクヤ",
+          "焔魔るり",
+          "羽緒"
+        ],
+        "variant": "アクリルスタンド NEUN",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "RK Music Halloween Goods 2026",
+        "singers": [
+          "BAMBI",
+          "NEUN",
+          "XIDEN",
+          "サクヤ",
+          "焔魔るり",
+          "羽緒"
+        ],
+        "variant": "アクリルスタンド XIDEN",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "RK Music Halloween Goods 2026",
+        "singers": [
+          "BAMBI",
+          "NEUN",
+          "XIDEN",
+          "サクヤ",
+          "焔魔るり",
+          "羽緒"
+        ],
+        "variant": "蓄光缶バッジ 焔魔るり",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "RK Music Halloween Goods 2026",
+        "singers": [
+          "BAMBI",
+          "NEUN",
+          "XIDEN",
+          "サクヤ",
+          "焔魔るり",
+          "羽緒"
+        ],
+        "variant": "蓄光缶バッジ 羽緒",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "RK Music Halloween Goods 2026",
+        "singers": [
+          "BAMBI",
+          "NEUN",
+          "XIDEN",
+          "サクヤ",
+          "焔魔るり",
+          "羽緒"
+        ],
+        "variant": "蓄光缶バッジ BAMBI",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "RK Music Halloween Goods 2026",
+        "singers": [
+          "BAMBI",
+          "NEUN",
+          "XIDEN",
+          "サクヤ",
+          "焔魔るり",
+          "羽緒"
+        ],
+        "variant": "蓄光缶バッジ サクヤ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "RK Music Halloween Goods 2026",
+        "singers": [
+          "BAMBI",
+          "NEUN",
+          "XIDEN",
+          "サクヤ",
+          "焔魔るり",
+          "羽緒"
+        ],
+        "variant": "蓄光缶バッジ NEUN",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "RK Music Halloween Goods 2026",
+        "singers": [
+          "BAMBI",
+          "NEUN",
+          "XIDEN",
+          "サクヤ",
+          "焔魔るり",
+          "羽緒"
+        ],
+        "variant": "蓄光缶バッジ XIDEN",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "RK Music Halloween Goods 2026",
+        "singers": [
+          "BAMBI",
+          "NEUN",
+          "XIDEN",
+          "サクヤ",
+          "焔魔るり",
+          "羽緒"
+        ],
+        "variant": "B2 タペストリー",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "RK Music Halloween Goods 2026",
+        "singers": [
+          "BAMBI",
+          "NEUN",
+          "XIDEN",
+          "サクヤ",
+          "焔魔るり",
+          "羽緒"
+        ],
+        "variant": "ランダムチェキ風カード（全６種）",
+        "before": true,
+        "after": false
+      }
+    ]
+  },
+  {
     "date": "2026-12-03T07:34:03.596460+09:00",
     "new_products": [
       {
