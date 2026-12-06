@@ -1,5 +1,99 @@
 [
   {
+    "date": "2026-12-06T17:40:16.025908+09:00",
+    "new_products": [
+      {
+        "id": 15618749006050,
+        "title": "るりとなぎ-冬のうたまつり-【受注生産】",
+        "handle": "ruritonagi_fuyu_2026_bromide",
+        "singers": [
+          "LIVE UNION",
+          "水瀬 凪",
+          "焔魔るり"
+        ],
+        "tags": [
+          "LIVE UNION",
+          "NEW",
+          "RK Music",
+          "受注生産商品",
+          "水瀬 凪",
+          "焔魔るり"
+        ],
+        "thumbnail": "https://cdn.shopify.com/s/files/1/0747/7778/8642/files/EC__02_4e941eb7-01b6-432d-bd8f-4d5d2b5e4b58.jpg?v=1796363909",
+        "url": "https://shop.reality-studios.inc/products/ruritonagi_fuyu_2026_bromide",
+        "published_at": "2026-12-05T18:00:04+09:00",
+        "updated_at": "2026-12-06T17:40:15+09:00",
+        "variants": [
+          {
+            "title": "ランダム場面写ブロマイド",
+            "price": 500,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": 15602702778594,
+        "title": "るりとなぎ-冬のうたまつり-【在庫販売】",
+        "handle": "ruritonagi_fuyu_2026",
+        "singers": [
+          "LIVE UNION",
+          "水瀬 凪",
+          "焔魔るり"
+        ],
+        "tags": [
+          "LIVE UNION",
+          "NEW",
+          "RK Music",
+          "水瀬 凪",
+          "焔魔るり"
+        ],
+        "thumbnail": "https://cdn.shopify.com/s/files/1/0747/7778/8642/files/EC_SP.jpg?v=1796267773",
+        "url": "https://shop.reality-studios.inc/products/ruritonagi_fuyu_2026",
+        "published_at": "2026-12-05T18:00:04+09:00",
+        "updated_at": "2026-12-06T17:40:15+09:00",
+        "variants": [
+          {
+            "title": "ビッグシルエットTシャツ　Lサイズ",
+            "price": 7500,
+            "available": true
+          },
+          {
+            "title": "ビッグシルエットTシャツ　XLサイズ",
+            "price": 7500,
+            "available": true
+          },
+          {
+            "title": "トートバッグ",
+            "price": 3000,
+            "available": true
+          },
+          {
+            "title": "クリアバンド",
+            "price": 1500,
+            "available": true
+          },
+          {
+            "title": "ステッカー3種セット",
+            "price": 1300,
+            "available": true
+          },
+          {
+            "title": "ペンライトフィルム　【焔魔るり】",
+            "price": 1000,
+            "available": true
+          },
+          {
+            "title": "ペンライトフィルム　【水瀬凪】",
+            "price": 1000,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "removed_products": [],
+    "availability_changes": []
+  },
+  {
     "date": "2026-12-05T17:54:23.365524+09:00",
     "new_products": [
       {
