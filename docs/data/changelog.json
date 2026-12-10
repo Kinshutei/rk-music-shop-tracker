@@ -1,5 +1,129 @@
 [
   {
+    "date": "2026-12-11T00:11:41.830855+09:00",
+    "new_products": [],
+    "removed_products": [],
+    "availability_changes": [
+      {
+        "product_title": "Diα Birthday Goods 2026",
+        "singers": [
+          "Diα"
+        ],
+        "variant": "コンプリートセット (Tシャツ/Mサイズ)",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "Diα Birthday Goods 2026",
+        "singers": [
+          "Diα"
+        ],
+        "variant": "コンプリートセット (Tシャツ/Lサイズ)",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "Diα Birthday Goods 2026",
+        "singers": [
+          "Diα"
+        ],
+        "variant": "コンプリートセット (Tシャツ/XLサイズ)",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "Diα Birthday Goods 2026",
+        "singers": [
+          "Diα"
+        ],
+        "variant": "Tシャツ Mサイズ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "Diα Birthday Goods 2026",
+        "singers": [
+          "Diα"
+        ],
+        "variant": "Tシャツ Lサイズ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "Diα Birthday Goods 2026",
+        "singers": [
+          "Diα"
+        ],
+        "variant": "Tシャツ XLサイズ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "Diα Birthday Goods 2026",
+        "singers": [
+          "Diα"
+        ],
+        "variant": "アクリルスタンド",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "Diα Birthday Goods 2026",
+        "singers": [
+          "Diα"
+        ],
+        "variant": "アクリルキーホルダー",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "Diα Birthday Goods 2026",
+        "singers": [
+          "Diα"
+        ],
+        "variant": "グラス",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "Diα Birthday Goods 2026",
+        "singers": [
+          "Diα"
+        ],
+        "variant": "ステッカーセット（5種）",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "Diα Birthday Goods 2026",
+        "singers": [
+          "Diα"
+        ],
+        "variant": "マルチポーチ",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "Diα Birthday Goods 2026",
+        "singers": [
+          "Diα"
+        ],
+        "variant": "ブロマイドセット（3種）",
+        "before": true,
+        "after": false
+      },
+      {
+        "product_title": "Diα Birthday Goods 2026",
+        "singers": [
+          "Diα"
+        ],
+        "variant": "トレーディングチェキ風カード （全7種ランダム）",
+        "before": true,
+        "after": false
+      }
+    ]
+  },
+  {
     "date": "2026-12-09T21:31:05.210783+09:00",
     "new_products": [],
     "removed_products": [],
@@ -13116,132 +13240,5 @@
     ],
     "removed_products": [],
     "availability_changes": []
-  },
-  {
-    "date": "2026-05-14T13:51:23.048335+09:00",
-    "new_products": [],
-    "removed_products": [],
-    "availability_changes": [
-      {
-        "product_title": "瀬戸乃とと Half Anniversary Goods 『TOTO SAMA- 2026』",
-        "singers": [
-          "LIVE UNION",
-          "瀬戸乃とと"
-        ],
-        "variant": "『TOTO SAMA- 2026』 コンプリートセット【Tシャツ M】",
-        "before": true,
-        "after": false
-      },
-      {
-        "product_title": "瀬戸乃とと Half Anniversary Goods 『TOTO SAMA- 2026』",
-        "singers": [
-          "LIVE UNION",
-          "瀬戸乃とと"
-        ],
-        "variant": "『TOTO SAMA- 2026』 コンプリートセット【Tシャツ L】",
-        "before": true,
-        "after": false
-      },
-      {
-        "product_title": "瀬戸乃とと Half Anniversary Goods 『TOTO SAMA- 2026』",
-        "singers": [
-          "LIVE UNION",
-          "瀬戸乃とと"
-        ],
-        "variant": "『TOTO SAMA- 2026』 コンプリートセット【Tシャツ XL】",
-        "before": true,
-        "after": false
-      },
-      {
-        "product_title": "瀬戸乃とと Half Anniversary Goods 『TOTO SAMA- 2026』",
-        "singers": [
-          "LIVE UNION",
-          "瀬戸乃とと"
-        ],
-        "variant": "Tシャツ（Mサイズ）",
-        "before": true,
-        "after": false
-      },
-      {
-        "product_title": "瀬戸乃とと Half Anniversary Goods 『TOTO SAMA- 2026』",
-        "singers": [
-          "LIVE UNION",
-          "瀬戸乃とと"
-        ],
-        "variant": "Tシャツ（Lサイズ）",
-        "before": true,
-        "after": false
-      },
-      {
-        "product_title": "瀬戸乃とと Half Anniversary Goods 『TOTO SAMA- 2026』",
-        "singers": [
-          "LIVE UNION",
-          "瀬戸乃とと"
-        ],
-        "variant": "Tシャツ（XLサイズ）",
-        "before": true,
-        "after": false
-      },
-      {
-        "product_title": "瀬戸乃とと Half Anniversary Goods 『TOTO SAMA- 2026』",
-        "singers": [
-          "LIVE UNION",
-          "瀬戸乃とと"
-        ],
-        "variant": "アクリルジオラマ",
-        "before": true,
-        "after": false
-      },
-      {
-        "product_title": "瀬戸乃とと Half Anniversary Goods 『TOTO SAMA- 2026』",
-        "singers": [
-          "LIVE UNION",
-          "瀬戸乃とと"
-        ],
-        "variant": "グラス＆アクリルコースターセット",
-        "before": true,
-        "after": false
-      },
-      {
-        "product_title": "瀬戸乃とと Half Anniversary Goods 『TOTO SAMA- 2026』",
-        "singers": [
-          "LIVE UNION",
-          "瀬戸乃とと"
-        ],
-        "variant": "キャップ",
-        "before": true,
-        "after": false
-      },
-      {
-        "product_title": "瀬戸乃とと Half Anniversary Goods 『TOTO SAMA- 2026』",
-        "singers": [
-          "LIVE UNION",
-          "瀬戸乃とと"
-        ],
-        "variant": "アクリルカラビナ",
-        "before": true,
-        "after": false
-      },
-      {
-        "product_title": "瀬戸乃とと Half Anniversary Goods 『TOTO SAMA- 2026』",
-        "singers": [
-          "LIVE UNION",
-          "瀬戸乃とと"
-        ],
-        "variant": "ランダムステッカー（全5種）",
-        "before": true,
-        "after": false
-      },
-      {
-        "product_title": "瀬戸乃とと Half Anniversary Goods 『TOTO SAMA- 2026』",
-        "singers": [
-          "LIVE UNION",
-          "瀬戸乃とと"
-        ],
-        "variant": "えるゆーぬいポーチ “瀬戸乃とと Ver.”",
-        "before": true,
-        "after": false
-      }
-    ]
   }
 ]
