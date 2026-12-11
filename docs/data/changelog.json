@@ -1,5 +1,176 @@
 [
   {
+    "date": "2026-12-12T01:13:58.303386+09:00",
+    "new_products": [
+      {
+        "id": 15633011704034,
+        "title": "HTH SUPPLY WINTER COLLECTION 2026",
+        "handle": "hth-supply-winter-collection-2026",
+        "singers": [
+          "BAMBI",
+          "HONK THE HORN",
+          "MOCO"
+        ],
+        "tags": [
+          "BAMBI",
+          "HONK THE HORN",
+          "MOCO",
+          "NEW",
+          "RK Music",
+          "受注生産商品"
+        ],
+        "thumbnail": "https://cdn.shopify.com/s/files/1/0747/7778/8642/files/HTH.png?v=1796980363",
+        "url": "https://shop.reality-studios.inc/products/hth-supply-winter-collection-2026",
+        "published_at": "2026-12-11T19:00:08+09:00",
+        "updated_at": "2026-12-12T01:13:58+09:00",
+        "variants": [
+          {
+            "title": "コンプリートセット　フーディ 白 Mサイズ",
+            "price": 23400,
+            "available": true
+          },
+          {
+            "title": "コンプリートセット　フーディ 白 Lサイズ",
+            "price": 23400,
+            "available": true
+          },
+          {
+            "title": "コンプリートセット　フーディ 白 XLサイズ",
+            "price": 23400,
+            "available": true
+          },
+          {
+            "title": "コンプリートセット　フーディ 黒 Mサイズ",
+            "price": 23400,
+            "available": true
+          },
+          {
+            "title": "コンプリートセット　フーディ 黒 Lサイズ",
+            "price": 23400,
+            "available": true
+          },
+          {
+            "title": "コンプリートセット　フーディ 黒 XLサイズ",
+            "price": 23400,
+            "available": true
+          },
+          {
+            "title": "フーディ 白 Mサイズ",
+            "price": 9000,
+            "available": true
+          },
+          {
+            "title": "フーディ 白 Lサイズ",
+            "price": 9000,
+            "available": true
+          },
+          {
+            "title": "フーディ 白 XLサイズ",
+            "price": 9000,
+            "available": true
+          },
+          {
+            "title": "フーディ 黒 Mサイズ",
+            "price": 9000,
+            "available": true
+          },
+          {
+            "title": "フーディ 黒 Lサイズ",
+            "price": 9000,
+            "available": true
+          },
+          {
+            "title": "フーディ 黒 XLサイズ",
+            "price": 9000,
+            "available": true
+          },
+          {
+            "title": "ラグマット",
+            "price": 9000,
+            "available": true
+          },
+          {
+            "title": "アクリルスタンド MOCO",
+            "price": 2200,
+            "available": true
+          },
+          {
+            "title": "アクリルスタンド BAMBI",
+            "price": 2200,
+            "available": true
+          },
+          {
+            "title": "缶バッジセット（全2種）",
+            "price": 1000,
+            "available": true
+          },
+          {
+            "title": "ランダムチェキ風カード（全5種）",
+            "price": 500,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": 15628584714466,
+        "title": "羽緒 BIRTHDAY GOODS 2026",
+        "handle": "hao-birthday-goods-2026",
+        "singers": [
+          "羽緒"
+        ],
+        "tags": [
+          "NEW",
+          "RK Music",
+          "受注生産商品",
+          "羽緒"
+        ],
+        "thumbnail": "https://cdn.shopify.com/s/files/1/0747/7778/8642/files/hao_BD2026_EC_1210_2ol-02.png?v=1796904898",
+        "url": "https://shop.reality-studios.inc/products/hao-birthday-goods-2026",
+        "published_at": "2026-12-11T00:17:02+09:00",
+        "updated_at": "2026-12-12T01:13:58+09:00",
+        "variants": [
+          {
+            "title": "コンプリートセット",
+            "price": 15400,
+            "available": true
+          },
+          {
+            "title": "ブランケット",
+            "price": 6000,
+            "available": true
+          },
+          {
+            "title": "F3キャンバスボード",
+            "price": 4500,
+            "available": true
+          },
+          {
+            "title": "座れるアクリルスタンド",
+            "price": 2200,
+            "available": true
+          },
+          {
+            "title": "ステッカー４種セット",
+            "price": 1500,
+            "available": true
+          },
+          {
+            "title": "ポストカード４種セット",
+            "price": 1200,
+            "available": true
+          },
+          {
+            "title": "ランダムフォト風カード",
+            "price": 500,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "removed_products": [],
+    "availability_changes": []
+  },
+  {
     "date": "2026-12-11T00:11:41.830855+09:00",
     "new_products": [],
     "removed_products": [],
@@ -13089,150 +13260,6 @@
           {
             "title": "A4アクリルパネル",
             "price": 4500,
-            "available": true
-          }
-        ]
-      }
-    ],
-    "removed_products": [],
-    "availability_changes": []
-  },
-  {
-    "date": "2026-05-16T13:32:42.253256+09:00",
-    "new_products": [
-      {
-        "id": 9197746454754,
-        "title": "KMNZ 4th ONE-MAN LIVE「AREA111」Blu-ray",
-        "handle": "kmnz-4th-one-man-live-area111-blu-ray",
-        "singers": [
-          "KMNZ",
-          "LITA",
-          "NERO",
-          "TINA"
-        ],
-        "tags": [
-          "KMNZ",
-          "LITA",
-          "NERO",
-          "NEW",
-          "RK Music",
-          "TINA",
-          "受注生産商品"
-        ],
-        "thumbnail": "https://cdn.shopify.com/s/files/1/0747/7778/8642/files/1_d2cde35f-5b93-44fd-88c6-dd45c5a9ae85.png?v=1778833515",
-        "url": "https://shop.reality-studios.inc/products/kmnz-4th-one-man-live-area111-blu-ray",
-        "published_at": "2026-05-15T18:00:03+09:00",
-        "updated_at": "2026-05-16T13:32:42+09:00",
-        "variants": [
-          {
-            "title": "【Blu-ray】KMNZ 4th ONE-MAN LIVE「AREA111」",
-            "price": 15000,
-            "available": true
-          }
-        ]
-      },
-      {
-        "id": 9197729382626,
-        "title": "KMNZ 「3DOGS 2YEAR」",
-        "handle": "kmnz-3dogs-2year-goods",
-        "singers": [
-          "KMNZ",
-          "LITA",
-          "NERO",
-          "TINA"
-        ],
-        "tags": [
-          "KMNZ",
-          "LITA",
-          "NERO",
-          "NEW",
-          "RK Music",
-          "TINA",
-          "受注生産商品"
-        ],
-        "thumbnail": "https://cdn.shopify.com/s/files/1/0747/7778/8642/files/KMNZ3D2YSP.png?v=1778811950",
-        "url": "https://shop.reality-studios.inc/products/kmnz-3dogs-2year-goods",
-        "published_at": "2026-05-15T18:00:04+09:00",
-        "updated_at": "2026-05-16T13:32:42+09:00",
-        "variants": [
-          {
-            "title": "3DOGS 2YEAR GOODS SET（A：gray）",
-            "price": 23800,
-            "available": true
-          },
-          {
-            "title": "3DOGS 2YEAR GOODS SET（B：navy）",
-            "price": 23800,
-            "available": true
-          },
-          {
-            "title": "Sweat Set-Up Hoodie（Mサイズ）",
-            "price": 11000,
-            "available": true
-          },
-          {
-            "title": "Sweat Set-Up Hoodie（Lサイズ）",
-            "price": 11000,
-            "available": true
-          },
-          {
-            "title": "Sweat Set-Up Hoodie（XLサイズ）",
-            "price": 11000,
-            "available": true
-          },
-          {
-            "title": "Sweat Set-Up Pants（Mサイズ）",
-            "price": 11000,
-            "available": true
-          },
-          {
-            "title": "Sweat Set-Up Pants（Lサイズ）",
-            "price": 11000,
-            "available": true
-          },
-          {
-            "title": "Sweat Set-Up Pants（XLサイズ）",
-            "price": 11000,
-            "available": true
-          },
-          {
-            "title": "Acrylicstand（LITA）",
-            "price": 2200,
-            "available": true
-          },
-          {
-            "title": "Acrylicstand（TINA）",
-            "price": 2200,
-            "available": true
-          },
-          {
-            "title": "Acrylicstand（NERO）",
-            "price": 2200,
-            "available": true
-          },
-          {
-            "title": "Umbrella Holder（A：gray）",
-            "price": 3000,
-            "available": true
-          },
-          {
-            "title": "Umbrella Holder（B：navy）",
-            "price": 3000,
-            "available": true
-          },
-          {
-            "title": "Clear Pouch",
-            "price": 3500,
-            "available": true
-          },
-          {
-            "title": "Carabiner Stainless Mug",
-            "price": 3500,
-            "available": true
-          },
-          {
-            "title": "Random CD Jacket Keychain（全9種）",
-            "price": 800,
             "available": true
           }
         ]
