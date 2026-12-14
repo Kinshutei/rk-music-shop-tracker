@@ -1,5 +1,109 @@
 [
   {
+    "date": "2026-12-15T00:26:33.415084+09:00",
+    "new_products": [
+      {
+        "id": 15658211901666,
+        "title": "VESPERBELL WINTER COLLECTION 2026",
+        "handle": "vesperbell-winter-collection-2026",
+        "singers": [
+          "VESPERBELL",
+          "カスカ",
+          "ヨミ"
+        ],
+        "tags": [
+          "NEW",
+          "RK Music",
+          "VESPERBELL",
+          "カスカ",
+          "ヨミ",
+          "受注生産商品"
+        ],
+        "thumbnail": "https://cdn.shopify.com/s/files/1/0747/7778/8642/files/VESP_LOGO_-06.jpg?v=1797218361",
+        "url": "https://shop.reality-studios.inc/products/vesperbell-winter-collection-2026",
+        "published_at": "2026-12-14T18:00:05+09:00",
+        "updated_at": "2026-12-15T00:26:33+09:00",
+        "variants": [
+          {
+            "title": "グッズセット　ロングTシャツ　Mサイズ",
+            "price": 27100,
+            "available": true
+          },
+          {
+            "title": "グッズセット　ロングTシャツ　Lサイズ",
+            "price": 27100,
+            "available": true
+          },
+          {
+            "title": "グッズセット　ロングTシャツ　XLサイズ",
+            "price": 27100,
+            "available": true
+          },
+          {
+            "title": "サポーターマフラー",
+            "price": 13000,
+            "available": true
+          },
+          {
+            "title": "ロングTシャツ　Mサイズ",
+            "price": 8500,
+            "available": true
+          },
+          {
+            "title": "ロングTシャツ　Lサイズ",
+            "price": 8500,
+            "available": true
+          },
+          {
+            "title": "ロングTシャツ　XLサイズ",
+            "price": 8500,
+            "available": true
+          },
+          {
+            "title": "アクリルスタンド",
+            "price": 2200,
+            "available": true
+          },
+          {
+            "title": "アクリルカラビナ",
+            "price": 1500,
+            "available": true
+          },
+          {
+            "title": "揺れるアクリルキーホルダー",
+            "price": 1500,
+            "available": true
+          },
+          {
+            "title": "ステッカー2種セット",
+            "price": 900,
+            "available": true
+          },
+          {
+            "title": "ランダムチェキ風カード　（全5種）",
+            "price": 500,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "removed_products": [],
+    "availability_changes": [
+      {
+        "product_title": "KMNZ 「KMN T」",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "variant": "KMN T（ダークブラウン/Lサイズ）",
+        "before": true,
+        "after": false
+      }
+    ]
+  },
+  {
     "date": "2026-12-12T01:13:58.303386+09:00",
     "new_products": [
       {
@@ -13191,76 +13295,6 @@
             "title": "ランダムフォト風カード（全5種）",
             "price": 500,
             "available": false
-          }
-        ]
-      }
-    ],
-    "removed_products": [],
-    "availability_changes": []
-  },
-  {
-    "date": "2026-05-17T13:55:39.330629+09:00",
-    "new_products": [
-      {
-        "id": 9197769588962,
-        "title": "NUROJUNK DEBUT GOODS2026",
-        "handle": "nurojunk-debut-goods",
-        "singers": [
-          "NUROJUNK",
-          "カグラ",
-          "サクヤ"
-        ],
-        "tags": [
-          "NEW",
-          "NUROJUNK",
-          "カグラ",
-          "サクヤ",
-          "受注生産商品"
-        ],
-        "thumbnail": "https://cdn.shopify.com/s/files/1/0747/7778/8642/files/NJ_debut_EC_0513_1ol_02.png?v=1778748748",
-        "url": "https://shop.reality-studios.inc/products/nurojunk-debut-goods",
-        "published_at": "2026-05-16T21:00:05+09:00",
-        "updated_at": "2026-05-17T13:55:39+09:00",
-        "variants": [
-          {
-            "title": "デビューグッズセット",
-            "price": 9400,
-            "available": true
-          },
-          {
-            "title": "アクリルスタンド（カグラ）",
-            "price": 2200,
-            "available": true
-          },
-          {
-            "title": "アクリルスタンド（サクヤ）",
-            "price": 2200,
-            "available": true
-          },
-          {
-            "title": "ホログラムステッカーセット（2種）",
-            "price": 1000,
-            "available": true
-          },
-          {
-            "title": "ステンレストレイ",
-            "price": 2500,
-            "available": true
-          },
-          {
-            "title": "ミラーアクリルキーホルダー",
-            "price": 1500,
-            "available": true
-          },
-          {
-            "title": "ランダムチェキ風カード（全4種）",
-            "price": 500,
-            "available": true
-          },
-          {
-            "title": "A4アクリルパネル",
-            "price": 4500,
-            "available": true
           }
         ]
       }
