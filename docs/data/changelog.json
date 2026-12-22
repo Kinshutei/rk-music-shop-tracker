@@ -1,5 +1,220 @@
 [
   {
+    "date": "2026-12-22T16:26:31.833875+09:00",
+    "new_products": [
+      {
+        "id": 15664619094242,
+        "title": "BAMBI BD 2026 OFFICIAL GOODS",
+        "handle": "bambi-bd-2026-official-goods",
+        "singers": [
+          "BAMBI",
+          "HONK THE HORN"
+        ],
+        "tags": [
+          "BAMBI",
+          "HONK THE HORN",
+          "NEW",
+          "RK Music",
+          "受注生産商品"
+        ],
+        "thumbnail": "https://cdn.shopify.com/s/files/1/0747/7778/8642/files/HTH_BAMBIBD_EC_1218_1ol_02.png?v=1797576949",
+        "url": "https://shop.reality-studios.inc/products/bambi-bd-2026-official-goods",
+        "published_at": "2026-12-21T20:00:03+09:00",
+        "updated_at": "2026-12-22T16:26:31+09:00",
+        "variants": [
+          {
+            "title": "コンプリートセット (Tシャツ/Mサイズ)",
+            "price": 16500,
+            "available": true
+          },
+          {
+            "title": "コンプリートセット (Tシャツ/Lサイズ)",
+            "price": 16500,
+            "available": true
+          },
+          {
+            "title": "コンプリートセット (Tシャツ/XLサイズ)",
+            "price": 16500,
+            "available": true
+          },
+          {
+            "title": "ビッグシルエットTシャツ Mサイズ",
+            "price": 7500,
+            "available": true
+          },
+          {
+            "title": "ビッグシルエットTシャツ Lサイズ",
+            "price": 7500,
+            "available": true
+          },
+          {
+            "title": "ビッグシルエットTシャツ XLサイズ",
+            "price": 7500,
+            "available": true
+          },
+          {
+            "title": "箸＆箸置きセット",
+            "price": 3500,
+            "available": true
+          },
+          {
+            "title": "ネームタグ",
+            "price": 2500,
+            "available": true
+          },
+          {
+            "title": "BAMBI IDカード",
+            "price": 1500,
+            "available": true
+          },
+          {
+            "title": "ステッカー5種セット",
+            "price": 1500,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": 15664574529762,
+        "title": "KMN SUPPLY 2026 WINTER",
+        "handle": "kmn-supply-2026-winter",
+        "singers": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "TINA"
+        ],
+        "tags": [
+          "KMNZ",
+          "LITA",
+          "NERO",
+          "NEW",
+          "RK Music",
+          "TINA",
+          "受注生産商品"
+        ],
+        "thumbnail": "https://cdn.shopify.com/s/files/1/0747/7778/8642/files/KMNSUPPLY2026WINTER_ECSP.jpg?v=1797851357",
+        "url": "https://shop.reality-studios.inc/products/kmn-supply-2026-winter",
+        "published_at": "2026-12-22T11:00:01+09:00",
+        "updated_at": "2026-12-22T16:26:31+09:00",
+        "variants": [
+          {
+            "title": "KMN SUPPLY 2026 WINTER コンプリートセット",
+            "price": 33800,
+            "available": true
+          },
+          {
+            "title": "KMNZ × NIGHT HIKE COLLABORATION Random Trading Cards",
+            "price": 1000,
+            "available": true
+          },
+          {
+            "title": "KMN Acrylic Stand LITA ver.",
+            "price": 2200,
+            "available": true
+          },
+          {
+            "title": "KMN Acrylic Stand TINA ver.",
+            "price": 2200,
+            "available": true
+          },
+          {
+            "title": "KMN Acrylic Stand NERO ver.",
+            "price": 2200,
+            "available": true
+          },
+          {
+            "title": "KMN Neck Warmer",
+            "price": 5000,
+            "available": true
+          },
+          {
+            "title": "KMN Square Pouch",
+            "price": 5000,
+            "available": true
+          },
+          {
+            "title": "KMNKNIT - L",
+            "price": 13500,
+            "available": true
+          },
+          {
+            "title": "KMNKNIT - XL",
+            "price": 13500,
+            "available": true
+          },
+          {
+            "title": "KMN Flight Cap",
+            "price": 8000,
+            "available": true
+          },
+          {
+            "title": "KMN Earmuffs",
+            "price": 6200,
+            "available": true
+          },
+          {
+            "title": "【CD】Here we go!!!",
+            "price": 3000,
+            "available": true
+          },
+          {
+            "title": "SUPPLIER × KMNSUPPLY COLLABORATIONS Zip Hoodie - L",
+            "price": 20000,
+            "available": true
+          },
+          {
+            "title": "SUPPLIER × KMNSUPPLY COLLABORATIONS Zip Hoodie - XL",
+            "price": 20000,
+            "available": true
+          },
+          {
+            "title": "SUPPLIER × KMNSUPPLY COLLABORATIONS Tee WHITE - L",
+            "price": 9000,
+            "available": true
+          },
+          {
+            "title": "SUPPLIER × KMNSUPPLY COLLABORATIONS Tee WHITE - XL",
+            "price": 9000,
+            "available": true
+          },
+          {
+            "title": "SUPPLIER × KMNSUPPLY COLLABORATIONS Tee BLACK - L",
+            "price": 9000,
+            "available": true
+          },
+          {
+            "title": "SUPPLIER × KMNSUPPLY COLLABORATIONS Tee BLACK - XL",
+            "price": 9000,
+            "available": true
+          },
+          {
+            "title": "SUPPLIER × KMNSUPPLY COLLABORATIONS Mesh Cap",
+            "price": 9000,
+            "available": true
+          },
+          {
+            "title": "SUPPLIER × KMNSUPPLY COLLABORATIONS Baseball Cap",
+            "price": 9000,
+            "available": true
+          },
+          {
+            "title": "SUPPLIER × KMNSUPPLY COLLABORATIONS Coach Jacket - L",
+            "price": 28000,
+            "available": true
+          },
+          {
+            "title": "SUPPLIER × KMNSUPPLY COLLABORATIONS Coach Jacket - XL",
+            "price": 28000,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "removed_products": [],
+    "availability_changes": []
+  },
+  {
     "date": "2026-12-16T05:07:41.230973+09:00",
     "new_products": [
       {
@@ -13082,165 +13297,5 @@
     ],
     "removed_products": [],
     "availability_changes": []
-  },
-  {
-    "date": "2026-05-19T14:06:25.068692+09:00",
-    "new_products": [],
-    "removed_products": [],
-    "availability_changes": [
-      {
-        "product_title": "LEWNE 1st ONE-MAN LIVE \"Figment\"",
-        "singers": [
-          "LEWNE"
-        ],
-        "variant": "ビッグシルエットTシャツ（Lサイズ）",
-        "before": false,
-        "after": true
-      },
-      {
-        "product_title": "LEWNE 1st ONE-MAN LIVE \"Figment\"",
-        "singers": [
-          "LEWNE"
-        ],
-        "variant": "ビッグシルエットTシャツ（XLサイズ）",
-        "before": false,
-        "after": true
-      },
-      {
-        "product_title": "LEWNE 1st ONE-MAN LIVE \"Figment\"",
-        "singers": [
-          "LEWNE"
-        ],
-        "variant": "フェイスタオル",
-        "before": false,
-        "after": true
-      },
-      {
-        "product_title": "LEWNE 1st ONE-MAN LIVE \"Figment\"",
-        "singers": [
-          "LEWNE"
-        ],
-        "variant": "アクリルスタンド",
-        "before": false,
-        "after": true
-      },
-      {
-        "product_title": "LEWNE 1st ONE-MAN LIVE \"Figment\"",
-        "singers": [
-          "LEWNE"
-        ],
-        "variant": "アクリルキーリング",
-        "before": false,
-        "after": true
-      },
-      {
-        "product_title": "LEWNE 1st ONE-MAN LIVE \"Figment\"",
-        "singers": [
-          "LEWNE"
-        ],
-        "variant": "缶バッジセット（2種）",
-        "before": false,
-        "after": true
-      },
-      {
-        "product_title": "LEWNE 1st ONE-MAN LIVE \"Figment\"",
-        "singers": [
-          "LEWNE"
-        ],
-        "variant": "F4キャンバスボード",
-        "before": false,
-        "after": true
-      },
-      {
-        "product_title": "LEWNE 1st ONE-MAN LIVE \"Figment\"",
-        "singers": [
-          "LEWNE"
-        ],
-        "variant": "トートバッグ",
-        "before": false,
-        "after": true
-      },
-      {
-        "product_title": "LEWNE 1st ONE-MAN LIVE \"Figment\"",
-        "singers": [
-          "LEWNE"
-        ],
-        "variant": "ペンライト",
-        "before": false,
-        "after": true
-      },
-      {
-        "product_title": "LEWNE 1st ONE-MAN LIVE \"Figment\"",
-        "singers": [
-          "LEWNE"
-        ],
-        "variant": "ペンライトフィルム",
-        "before": false,
-        "after": true
-      },
-      {
-        "product_title": "MEDA 4th ONE-MAN LIVE \"SOULNOVA\"",
-        "singers": [
-          "MEDA"
-        ],
-        "variant": "ロングスリーブTシャツ（XLサイズ）",
-        "before": false,
-        "after": true
-      },
-      {
-        "product_title": "MEDA 4th ONE-MAN LIVE \"SOULNOVA\"",
-        "singers": [
-          "MEDA"
-        ],
-        "variant": "フェイスタオル",
-        "before": false,
-        "after": true
-      },
-      {
-        "product_title": "MEDA 4th ONE-MAN LIVE \"SOULNOVA\"",
-        "singers": [
-          "MEDA"
-        ],
-        "variant": "アクリルスタンド",
-        "before": false,
-        "after": true
-      },
-      {
-        "product_title": "MEDA 4th ONE-MAN LIVE \"SOULNOVA\"",
-        "singers": [
-          "MEDA"
-        ],
-        "variant": "アクリルキーホルダー",
-        "before": false,
-        "after": true
-      },
-      {
-        "product_title": "MEDA 4th ONE-MAN LIVE \"SOULNOVA\"",
-        "singers": [
-          "MEDA"
-        ],
-        "variant": "缶バッジセット（2種）",
-        "before": false,
-        "after": true
-      },
-      {
-        "product_title": "MEDA 4th ONE-MAN LIVE \"SOULNOVA\"",
-        "singers": [
-          "MEDA"
-        ],
-        "variant": "F4キャンバスボード",
-        "before": false,
-        "after": true
-      },
-      {
-        "product_title": "MEDA 4th ONE-MAN LIVE \"SOULNOVA\"",
-        "singers": [
-          "MEDA"
-        ],
-        "variant": "トートバッグ",
-        "before": false,
-        "after": true
-      }
-    ]
   }
 ]
